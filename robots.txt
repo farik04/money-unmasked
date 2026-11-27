@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://farik04.github.io/money-unmasked/sitemap.xml
